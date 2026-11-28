@@ -1,0 +1,13 @@
+Window xClass=ZexroCrosshair.OverlayWindow
+        xmlns=httpschemas.microsoft.comwinfx2006xamlpresentation
+        xmlnsx=httpschemas.microsoft.comwinfx2006xaml
+        WindowStyle=None AllowsTransparency=True
+        Background=Transparent ShowInTaskbar=False
+        Topmost=True ResizeMode=NoResize
+        Width=160 Height=160 Left=-10000 Top=-10000
+    Grid xName=Host Background=Transparent
+        Path xName=OutlinePath Stroke=Black StrokeLineJoin=Round IsHitTestVisible=False
+        Path xName=ColorPath Stroke=#A020FF StrokeLineJoin=Round IsHitTestVisible=False
+        Ellipse xName=Dot Fill=#A020FF IsHitTestVisible=False
+    Grid
+Window
